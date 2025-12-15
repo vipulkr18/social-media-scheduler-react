@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f8fc;
+}
+
+.page {
+  max-width: 1300px;
+  margin: auto;
+  padding: 30px;
+}
+
+.main-title {
+  text-align: center;
+  color: #2f49d1;
+  font-size: 38px;
+}
+
+.tagline {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 40px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+label {
+  margin-top: 16px;
+  display: block;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.image-box {
+  margin-top: 6px;
+  padding: 30px;
+  text-align: center;
+  border: 2px dashed #d1d5db;
+  color: #9ca3af;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+}
+
+.upload-btn {
+  margin: 12px auto 0;   /* 👈 auto se center */
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  display: block;       /* 👈 block important */
+  width: fit-content;
+}
+
+
+.platforms {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.platform {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.platform.active {
+  background: #2f49d1;
+  color: white;
+}
+
+.date-time {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.primary-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  background: #2f49d1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.empty {
+  margin-top: 40px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.post-card {
+  margin-top: 20px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.post-image {
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.delete {
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}
